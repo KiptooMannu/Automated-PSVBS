@@ -23,7 +23,7 @@
     "bcryptjs": "^2.4.3",
     "dotenv": "^16.4.7",
     "drizzle-orm": "^0.37.0",
-    "hono": "^4.6.12",
+    "hono": "^4.13.26",
     "jsonwebtoken": "^9.0.2",
     "neon": "^2.0.0",
     "node-fetch": "^2.7.0",
